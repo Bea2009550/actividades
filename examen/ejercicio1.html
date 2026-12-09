@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Club Senderista Sierra Norte</title>
+</head>
+<body>
+	<header>
+		<h1>Club Senderista Sierra Norte</h1>
+		<nav>
+			<ul>
+				<li><a href="#rutas">Rutas</a></li>
+				<li><a href="#calendario">Calendario</a></li>
+				<li><a href="#inscripcion">Inscripcion</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<main>
+		<section id="rutas">
+			<h2>Próximas rutas</h2>
+			<img src="./img/montana.svg" alt="Paisaje de la sierra norte" width="200" height="200">
+		<ol>
+				<li>Ruta del Cares
+					<ul>
+						<li>Hora de salida: 8:00</li>
+						<li>Material: botas de montaña y agua</li>
+					</ul>
+					
+				</li>
+				<li>La Pedriza</li>
+				<li>Camino Schmid</li>
+			</ol>
+			<p>Más información sobre este deporte en <a href="https://es.wikipedia.org/wiki/Senderismo" target="_blank">Wikipedia</a>.</p>
+		</section>
+
+		<section id="calendario">
+			<h2>Calendario de salidas</h2>
+			<table border="2">
+				<caption>Salidas del próximo trimestre</caption>
+				<tr>
+					<th>Rutas</th>
+					<th>Dificultad</th>
+					<th>Fecha</th>
+					<th>Distancia (km)</th>
+
+				</tr>
+				<tr>
+					<td>Ruta del Cares</td>
+					<td>Media</td>
+					<td>12/12/2026</td>
+					<td>24</td>
+					
+				</tr>
+				<tr>
+					<td>La pedriza</td>
+					<td>Alta</td>
+					<td>09/01/2027</td>
+					<td>10</td>
+					
+				</tr>
+				<tr>
+					<td>Camino Schmid</td>
+					<td>Baja</td>
+					<td>23/01/2027</td>
+					<td>8</td>
+				</tr>
+				<tr>
+					<td colspan="3">Total de kilómetros</td>
+					<td>42</td>
+				</tr>
+			</table>
+		</section>
+		<section id="inscripcion">
+			<h2>Inscripción</h2>
+			<form action="" method="get">
+				<fieldset>
+					<legend>Datos de inscripción</legend>
+					<p>
+						<label for="txtNombre">Nombre:</label>
+						<input type="text" name="txtNombre" id="txtNombre" required> 
+					</p>
+					<p>
+						<label for="txtCorreo">Correo Electrónico:</label>
+						<input type="email" name="txtCorreo" id="txtCorreo" required>
+					</p>
+					<p>
+						<label for="sRuta">Ruta elegida:</label>
+						<select id="sRuta" name="sRuta">
+							<option value="Ruta del Cares">Ruta del Cares</option>
+							<option value="La Pedriza">La Pedriza</option>
+							<option value="Camino Schmid">Camino Schmid</option>
+						</select>
+					</p>
+					<p>
+						Nivel:
+						<input type="radio" name="Nivel" id="principiante" value="principiante">
+						<label for="principiante">Principiante</label>
+						<input type="radio" name="Nivel" id="intermedio" value="intermedio">
+						<label for="intermedio">Intermedio</label>
+						<input type="radio" name="Nivel" id="experto" value="experto">
+						<label for="experto">Experto</label>
+					</p>
+					<p>
+						Material que necesitas:
+						<input type="checkbox" name="chkBastones" id="chkBastones" value="bastones">
+						<label for="chkBastones">Bastones</label>
+						<input type="checkbox" name="chkFrontal" id="chkFrontal" value="frontal">
+							<label for="chkFrontal">Frontal</label>
+					</p>
+					<p>
+						<label for="txtComentarios">Comentarios:</label>
+						<input type="text" name="txtComentarios" id="txtComentarios">
+					</p>
+					<input type="submit" id="btnEnviar" value="Enviar">
+					<input type="reset" id="btnBorrar" value="Borrar">
+				
+				</fieldset>	
+			</form>
+				
+
+		</section>
+
+	</main>
+</body>
+</html>

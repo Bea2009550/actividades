@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beatriz Obispo Santos</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+<body>
+    <!-- Cabecera principal con ID para el enlace interno del footer -->
+    <header id="inicio">
+        <!-- Menú de navegación a la izquierda -->
+        <nav>
+            <ul>
+                <li><a href="#">Estrenos</a></li>
+                <li><a href="#">Series</a></li>
+                <li><a href="#">Películas</a></li>
+                <!-- Enlace externo en nueva pestaña -->
+                <li><a href="https://www.iesmedinaazahara.es/" target="_blank">Mi Lista</a></li>
+            </ul>
+        </nav>
+     
+        <!-- Título principal a la derecha -->
+        <div class="logo">
+            <h1>CINEFLEX</h1>
+        </div>
+    </header>
+
+    <!-- Contenido principal de la web -->
+    <main>
+     
+        <!-- Sección 1: Formulario de registro y texto de bienvenida -->
+        <section class="seccion1">
+            <!-- Contenedor del formulario -->
+            <div class="contenedor-formulario">
+                <form action="" method="post">
+                    <h3>Crea tu cuenta</h3>
+                 
+                    <label for="correo">Correo Electrónico</label>
+                    <input type="email" name="correo" id="correo" placeholder="ejemplo@mail.com" required>
+                 
+                    <label for="contrasena">Contraseña</label>
+                    <input type="password" name="contrasena" id="contrasena" placeholder="******" required>
+                 
+                    <div class="grupo-checkbox">
+                        <input type="checkbox" name="condiciones" id="condiciones">
+                        <label for="condiciones">Acepto condiciones</label>
+                    </div>
+                 
+                    <input type="submit" value="Registrarse" class="btn-registrar">
+                </form>
+            </div>
+
+            <!-- Contenedor del texto informativo -->
+            <div class="contenedor-texto">
+                <h2>Cine sin límites.</h2>
+                <p>Disfruta donde quieras. Cancela cuando quieras. Las mejores series y películas exclusivas te esperan aquí.</p>
+            </div>
+        </section>
+
+        <!-- Sección 2: Galería de películas en cuadrícula 2x2 -->
+        <section class="seccion2">
+            <h2>Nuevos Lanzamientos</h2>
+
+            <div class="galeria">
+                <!-- Tarjeta 1: Interstellar -->
+                <article class="card">
+                    <img src="./img/peli1.jpg" alt="Cartel de la película Interstellar">
+                    <div class="card-contenido">
+                        <h3>Interstellar</h3>
+                        <p class="genero">Ciencia Ficción</p>
+                        <button type="button" class="btn-trailer">Ver Trailer</button>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 2: Joker -->
+                <article class="card">
+                    <img src="./img/peli2.jpg" alt="Cartel de la película Joker">
+                    <div class="card-contenido">
+                        <h3>Joker</h3>
+                        <p class="genero">Drama / Thriller</p>
+                        <button type="button" class="btn-trailer">Ver Trailer</button>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 3: Dune -->
+                <article class="card">
+                    <img src="./img/peli3.jpg" alt="Cartel de la película Dune">
+                    <div class="card-contenido">
+                        <h3>Dune</h3>
+                        <p class="genero">Aventura</p>
+                        <button type="button" class="btn-trailer">Ver Trailer</button>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 4: Avatar -->
+                <article class="card">
+                    <img src="./img/peli4.jpg" alt="Cartel de la película Avatar">
+                    <div class="card-contenido">
+                        <h3>Avatar</h3>
+                        <p class="genero">Fantasía</p>
+                        <button type="button" class="btn-trailer">Ver Trailer</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2025 CineFlex SMR - Todos los derechos reservados.</p>
+        <!-- Enlace interno hacia el id="inicio" del header -->
+        <p><a href="#inicio">Volver arriba</a></p>
+    </footer>
+</body>
+</html>
+
